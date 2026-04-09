@@ -1,0 +1,22 @@
+node_modules/
+dist/
+build/
+.cache/
+*.log
+.DS_Store
+Thumbs.db
+
+# Secrets — never commit
+.env
+.env.local
+.env.*.local
+server/.env
+client/.env
+client/.env.local
+client/.env.*.local
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
